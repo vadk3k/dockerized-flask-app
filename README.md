@@ -104,6 +104,12 @@ Git was used for version control, and GitHub was used to store and manage the pr
 
 The `.gitignore` file was used to prevent unnecessary local files such as the Python virtual environment from being uploaded.
 
+## Docker Hub
+
+The Docker image for this project is published on Docker Hub.
+
+[View Docker Image on Docker Hub](https://hub.docker.com/repository/docker/angineh/dockerized-flask-app)
+
 ## What I Learned
 
 * Creating a Python Flask application
